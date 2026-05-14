@@ -10,7 +10,7 @@ The projects explore how tangible user interfaces, data physicalization, Arduino
 |---|---|---|---|---|
 | MoodPin | Alternative Input / Output | A wearable tangible interface for non-verbal emotional expression through a rotatable faceplate and RGB LED feedback. | [PDF](./moodpin/MoodPin.pdf) | [Video](https://drive.google.com/file/d/1_CUZU1rEQ3hhPh-UP4PgAgXHsq61PvlW/view?usp=drive_link) |
 | FoodCycle Blocks | Data Physicalization | A tangible learning system that helps children understand farm-to-table food processes through physical blocks, machines, and LED feedback. | [PDF](./foodcycle-blocks/FoodCycle-Blocks.pdf) | [Video](https://drive.google.com/file/d/1WbKVDJTPTIi-S8LM1HJI0xUlb6nKrL_h/view?usp=drive_link) |
-| RhythmFit | CST + Design Fiction | A movement-to-music creativity support tool that turns physical exercise into real-time musical interaction using pose recognition and Arduino. | [PDF](./rhythmfit/RhythmFit.pdf) | [Video](https://drive.google.com/file/d/15yNyO3hix1MlyuRsfjrHC_PiUm7qaiuI/view?usp=drive_link) |
+| RhythmFit | CST + Design Fiction | A movement-to-music creativity support tool that turns physical exercise into real-time musical interaction using pose recognition and Arduino. | [PDF](./rhythmFit/RhythmFit.pdf) | [Video](https://drive.google.com/file/d/15yNyO3hix1MlyuRsfjrHC_PiUm7qaiuI/view?usp=drive_link) |
 
 ---
 
@@ -80,7 +80,7 @@ The project is situated within a design fiction scenario imagining a future wher
 - Machine learning prototyping
 - Arduino and Python integration
 
-[View Project](./rhythmfit)
+[View Project](./rhythmFit)
 
 ---
 
